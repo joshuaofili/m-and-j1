@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M&J Tech  Team Portfolio</title>
+    <style>
+    *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            /* Layout & Background */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f172a; /* Deep Dark Blue */
+            color: #ffffff;
+        }
+
+        /* HEADER */
+        .team-title {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        /* CONTAINER (The Architect's Layout) */
+        .team-container {
+            display: flex;
+            gap: 50px;
+            padding: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        /* CARD STYLES (Shared Structure) */
+        .card {
+            width: 280px;
+            padding: 35px 25px;
+            border-radius: 20px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .profile-circle {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin: 0 auto 20px auto;
+            border: 3px solid rgba(255, 255, 255, 0.5);
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        h2 {
+            margin: 10px 0 5px 0;
+            font-size: 1.8rem;
+        }
+
+        p {
+            margin: 0 0 25px 0;
+            font-size: 0.9rem;
+            opacity: 0.9;
+            letter-spacing: 1px;
+        }
+
+        /* UNIQUE THEMES (The Artist's Gradients) */
+        
+        /* Muhammad's Card */
+        .card-muhammad {
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            box-shadow: 0 20px 30px rgba(30, 58, 138, 0.4);
+        }
+
+        /* Joshua's Card */
+        .card-joshua {
+            background: linear-gradient(135deg, #581c87, #c026d3);
+            box-shadow: 0 20px 30px rgba(88, 28, 135, 0.4);
+        }
+
+        /* BUTTONS */
+        button {
+            background-color: #00ff88; /* Neon Green */
+            color: #0f172a;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0, 255, 136, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #ffffff;
+            box-shadow: 0 0 20px #00ff88;
+            transform: scale(1.05);
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1 class="team-title">M&J TECH</h1>
+
+    <div class="team-container">
+        
+        <div class="card card-muhammad">
+            <div class="profile-circle"></div>
+            <h2>Muhammad</h2>
+            <p>WEB DEVELOPER</p>
+            <button>CONTACT</button>
+        </div>
+
+        <div class="card card-joshua">
+            <div class="profile-circle"></div>
+            <h2>Joshua</h2>
+            <p>LAYOUT ARCHITECT</p>
+            <button>CONTACT</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
